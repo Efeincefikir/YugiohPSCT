@@ -1,4 +1,4 @@
-# Yu-Gi-Oh! Card Creator Pro
+# Yu-Gi-Oh! Card Creator with PSCT
 
 A comprehensive, AI-powered Yu-Gi-Oh! card creator with PSCT conversion, archetype management, and print-ready outputs.
 
